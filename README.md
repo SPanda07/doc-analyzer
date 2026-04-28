@@ -156,6 +156,5 @@ What technologies are discussed?
 🔍 Highlight answer source text
 
 
-Soumya Kanta Sahoo
-🔗 LinkedIn: https://www.linkedin.com/in/soumya-kanta-sahoo/
-📧 Email: soumyakantasahoo08@gmail.com
+Sudhananda Panda
+📧 Email: sudhanandapanda7@gmail.com
